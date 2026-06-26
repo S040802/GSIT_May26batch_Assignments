@@ -1,0 +1,33 @@
+Question
+
+Write a Java program to store the following details using appropriate data types and display them:
+
+Student ID = 101
+Grade = A
+Passed = true
+Age = 18
+
+Print all values on the console.
+
+package dailyAssignment;
+
+public class StudentDetails {
+
+	public StudentDetails() {
+		// TODO Auto-generated constructor stub
+	}
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		int studentId = 101;
+        char grade = 'A';
+        boolean passed = true;
+        int age = 18;
+
+        System.out.println("Student ID: " + studentId);
+        System.out.println("Grade: " + grade);
+        System.out.println("Passed: " + passed);
+        System.out.println("Age: " + age);
+	}
+
+}
