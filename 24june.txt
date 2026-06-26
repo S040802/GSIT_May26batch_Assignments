@@ -1,0 +1,70 @@
+Assignment 1: ASCII Code Program
+Question:
+Write a Java program to print the ASCII value of the following characters:
+•	A 
+•	a 
+•	0 
+•	@ 
+Expected Output:
+ASCII value of A = 65
+ASCII value of a = 97
+ASCII value of 0 = 48
+ASCII value of @ = 64
+
+public class ASCIIValues {
+public static void main(String[] args) {
+char ch1 = 'A';
+char ch2 = 'a';
+char ch3 = '0';
+char ch4 = '@';
+
+System.out.println("ASCII value of A = " + (int) ch1);
+System.out.println("ASCII value of a = " + (int) ch2);
+System.out.println("ASCII value of 0 = " + (int) ch3);
+System.out.println("ASCII value of @ = " + (int) ch4);
+}
+}
+
+
+________________________________________
+Assignment 2: Print Triangle using println()
+Question:
+Write a Java program to print the following triangle pattern using only System.out.println() statements.
+Expected Output:
+*
+**
+***
+****
+*****
+Hint: Use 5 separate println statements.
+
+public class TrianglePattern {
+public static void main(String[] args) {
+System.out.println("*");
+System.out.println("**");
+System.out.println("***");
+System.out.println("****");
+System.out.println("*****");
+}
+}
+________________________________________
+Assignment 3: Type Casting
+Question:
+Create a Java program that:
+1.	Stores 10.75 in a double variable. 
+2.	Explicitly typecasts it to an int variable. 
+3.	Prints both values.
+
+public class TypeCastingExample {
+public static void main(String[] args) {
+float floatValue = 10.75f;
+
+// Explicit typecasting from float to int
+int intValue = (int) floatValue;
+
+System.out.println("Float value = " + floatValue);
+System.out.println("Integer value = " + intValue);
+}
+}
+}
+
